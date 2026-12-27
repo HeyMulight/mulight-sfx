@@ -5,4 +5,4 @@
 
 适用于本库 50 条音效的 WAV 和 MP3 文件，不包含演示视频及其中的第三方画面。
 
-https://heymulight.github.io/50-sfx-studio/#license
+https://heymulight.com/50-sfx-studio/#license
