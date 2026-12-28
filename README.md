@@ -2,6 +2,20 @@
 
 [在线试听和打包下载](https://heymulight.com/50-sfx-studio/)　·　[50 组提示词](prompts.md)　·　[73 个声音落点](cues.csv)　·　[音效授权声明](license.txt)
 
+## 沐光剪辑台 · Codex Skill 3.0
+
+交给 Codex 一段文案或一条视频，让它做粗剪、旁白、配乐、拟音和混音，再生成可精剪的剪映本地草稿。画面按镜头切开，旁白可按句分片，音乐单独一轨，重叠音效分开，每个落点都能独立调整。已有口播可保留，合成在一起的原声无法保证分离。该流程用于首次交付和兼容草稿的后续修改，不提供剪映打开时的实时双向同步。
+
+[查看 Skill](skills/muguang-sound/SKILL.md) · [制作流程](skills/muguang-sound/references/production.md) · [62 条音效文件](skills/muguang-sound/assets/sounds/) · [扩展库使用说明](skills/muguang-sound/assets/sounds/来源与使用说明.txt)
+
+1. 下载本仓库，把完整的 `skills/muguang-sound` 文件夹复制到 `%USERPROFILE%\.codex\skills\`。自定义 CODEX_HOME 的用户放到其 skills 子目录。已有同名技能请先备份。新开 Codex 会话。
+2. 本机需 Python 3.10+、NumPy、Pillow、FFmpeg 和剪映专业版 Windows 客户端。语音和音乐使用已接入的 Sound 或你提供的分轨。首次使用新音色可能需要授权。
+3. 发来文案或视频，写一句「用 $muguang-sound 做成片，分轨导入剪映」。Codex 会准备分镜、素材和音效表。导入能否显示以客户端版本和草稿目录为准。
+
+网页仍提供最初的 50 条和对应提示词。Skill 保留 01–50，新增 51–62，包含鼠标双击、滚轮、回车、快门、白板划线、硬币落桌等拟音。
+
+## 50 SFX 试听示范
+
 [![音效示范短片里的黑洞光环](media/cover.jpg)](https://heymulight.com/50-sfx-studio/)
 
 想听听一层气泡能把画面变成什么样？打开试听页，依次点 **A · 减一层** 和 **B · 完整版**。两段各 7.5 秒，盯住最后那滴水。
