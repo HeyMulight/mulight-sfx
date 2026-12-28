@@ -1,6 +1,0 @@
-interface:
-  display_name: "沐光剪辑台 · 自动成片"
-  short_description: "从文案或视频制作成片，配旁白、音乐和音效，分轨交给剪映精剪"
-  default_prompt: "用 $muguang-sound 把这段文案或视频做成完整短片，自动剪辑、配音、配乐、配音效、混音，生成可预览的成片和剪映本地分轨草稿。"
-policy:
-  allow_implicit_invocation: true

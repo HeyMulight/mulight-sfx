@@ -1,3 +1,0 @@
-草稿基础模板来自 pyJianYingDraft 0.3.1，作者 gary318。协议见 pyJianYingDraft-LICENSE.txt。
-https://github.com/GuanYixuan/pyJianYingDraft
-01–50 取自沐光 50 SFX，51–62 为沐光扩展拟音。音效使用范围见 sounds/来源与使用说明.txt。
