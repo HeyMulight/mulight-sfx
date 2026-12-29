@@ -1,3 +1,5 @@
+<img src="branding/readme.png" width="230" alt="沐光音效库">
+
 # 沐光音效库 · MuLight SFX
 
 **[打开 600 条试听页](https://heymulight.com/mulight-sfx/sfx600/)　·　[打包下载全部 WAV](https://github.com/HeyMulight/mulight-sfx/archive/refs/heads/sfx-600-v3.zip)　·　[查看音效总表](sfx600/音效总表.csv)　·　[安装剪辑 Skill](https://github.com/HeyMulight/mulight-editor#安装)**

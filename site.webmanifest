@@ -1,0 +1,25 @@
+{
+  "name": "沐光音效库",
+  "short_name": "沐光音效库",
+  "lang": "zh-CN",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./sfx600/",
+  "display": "standalone",
+  "background_color": "#101618",
+  "theme_color": "#101618",
+  "icons": [
+    {
+      "src": "branding/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "branding/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
