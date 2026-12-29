@@ -1,4 +1,25 @@
-# 50 SFX · 沐光的专属音效库
+# 沐光音效库 · 600 条 WAV
+
+**[打开 600 条试听页](https://heymulight.com/50-sfx-studio/sfx600/)　·　[打包下载全部 WAV](https://github.com/HeyMulight/50-sfx-studio/archive/refs/heads/sfx-600-v1.zip)　·　[查看音效总表](sfx600/音效总表.csv)　·　[安装剪辑 Skill](https://github.com/HeyMulight/mulight-editor#安装)**
+
+做产品片，搜「玻璃 落台」。做财报，搜「数字递增」。点名称能看到声音在第几秒应该碰上画面，点场景卡片可以复制整组落点。下载 ZIP 后完整解压，双击文件夹里的 `index.html` 即可离线试听。
+
+[30 秒纯音效示范](https://heymulight.com/50-sfx-studio/sfx600/Showreel.mp3) 用了 37 条音效，44 个落点。每段 5 秒，从产品开箱、软件操作、数据发布到工业装配、雨夜入室和发布会片头。[看六组落点表](sfx600/场景配方.json)
+
+| 剪辑场景 | 包含分类 | 条数 |
+| --- | --- | ---: |
+| 镜头与动效 | 运镜转场、蓄力下坠、冲击低频、图形弹跳 | 127 |
+| 数字界面 | 点击、状态通知、数据交易、科技故障 | 103 |
+| 产品与办公 | 产品包装、键鼠办公、纸笔书写 | 89 |
+| 装配与空间 | 机械工具、工业交通、门锁家居 | 103 |
+| 材质与人物 | 金属五金、木石碎裂、玻璃陶瓷、脚步服饰 | 107 |
+| 环境与生活 | 天气环境、水流气泡、餐厨饮品、庆典计时 | 71 |
+
+600 个 PCM 内容不同的文件，涵盖 358 个声音家族和 128 个 UCS 子类。不同力度、时长和取次分别计入文件总数。导出格式统一为 48 kHz、16 bit、双声道 WAV。原始格式、来源、SHA-256、同步点标注方式见[使用指南](sfx600/使用指南.txt)和[完整机器索引](sfx600/pro/index.json)。
+
+**授权按编号区分**　01–62 沿用[沐光原库说明](sfx600/来源与使用说明.txt)。1001–1538 从 [Wyzowl SFX Kit](https://github.com/wyzowl/sfx-kit) 和 [Lavender 汇编](https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds) 选入 538 条，上游标注为 [CC0 1.0](sfx600/pro/CC0-1.0.txt)。这部分没有对应的生成提示词。101–999 预留给旧项目私有音效。
+
+## 原版 50 SFX 与提示词
 
 [在线试听和打包下载](https://heymulight.com/50-sfx-studio/)　·　[50 组提示词](prompts.md)　·　[73 个声音落点](cues.csv)　·　[音效授权声明](license.txt)
 
@@ -8,7 +29,7 @@
 
 需要让 Codex 自动剪辑、复核拟音、混音并分轨导入剪映专业版，请到新仓库查看[安装方法](https://github.com/HeyMulight/mulight-editor#安装)和[使用说明](https://github.com/HeyMulight/mulight-editor/blob/main/skills/muguang-sound/SKILL.md)。已安装的调用名仍为 $muguang-sound。
 
-本仓库维护音效素材和试听网站。网页与默认下载包保留原来的 50 条和对应提示词。剪辑台调用的 [62 条 WAV 和索引](skills/muguang-sound/assets/sounds) 保留旧路径，01–50 编号不变，51–62 包括双击、滚轮、回车、快门、硬币落桌等。[查看扩展库使用说明](skills/muguang-sound/assets/sounds/来源与使用说明.txt)
+本仓库维护音效素材和试听网站。原版试听页仍可下载 50 条和对应提示词。剪辑台调用的 [62 条 WAV 和索引](skills/muguang-sound/assets/sounds) 保留旧路径，01–50 编号不变，51–62 包括双击、滚轮、回车、快门、硬币落桌等。[查看扩展库使用说明](skills/muguang-sound/assets/sounds/来源与使用说明.txt)
 
 ## 50 SFX 试听示范
 
@@ -18,7 +39,7 @@
 
 A 版先听水滴落下的那一下。B 版加回了 34 号「深海下潜」里的低频气泡。画面一帧没改，听起来却像跟着水滴沉了下去。
 
-## 怎么用
+## 原版怎么用
 
 - **直接剪片**　到[素材库](https://heymulight.com/50-sfx-studio/#sounds)搜编号或动作。试听后下载 WAV，48 kHz、16 位、立体声。MP3 适合快速挑选。
 - **想要整套**　点网页右上角「下载全部」。解压后打开「打开试听.html」，可离线使用。请保留文件夹结构。
@@ -51,7 +72,7 @@ A 版先听水滴落下的那一下。B 版加回了 34 号「深海下潜」里
 
 **对齐时记住一个公式**　素材起点 = 画面动作时间 − 原声响点 ÷ 变速倍率。比如画面在 4 秒处切换，原声在 0.6 秒响，速度调到 75%，就从 3.2 秒开始放。先听实际响点，提示词里的预期时间可能有偏差。
 
-## 来源与授权
+## 原版 50 条的来源与授权
 
 50 条音效由 OpenAI Sound 根据文字提示生成，经过筛选和后期处理。适用范围以[音效授权声明](license.txt)为准。在本库拥有的权利范围内，可免费修改并用于个人或商业创作，无需署名，禁止将原始音效重新打包售卖。AI 生成内容可能存在相似性，本库不提供绝对无侵权保证。
 
