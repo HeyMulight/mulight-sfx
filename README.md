@@ -1,6 +1,8 @@
-# 沐光音效库 · 600 条 WAV
+# 沐光音效库 · MuLight SFX
 
-**[打开 600 条试听页](https://heymulight.com/50-sfx-studio/sfx600/)　·　[打包下载全部 WAV](https://github.com/HeyMulight/50-sfx-studio/archive/refs/heads/sfx-600-v1.zip)　·　[查看音效总表](sfx600/音效总表.csv)　·　[安装剪辑 Skill](https://github.com/HeyMulight/mulight-editor#安装)**
+**[打开 600 条试听页](https://heymulight.com/50-sfx-studio/sfx600/)　·　[打包下载全部 WAV](https://github.com/HeyMulight/50-sfx-studio/archive/refs/heads/sfx-600-v2.zip)　·　[查看音效总表](sfx600/音效总表.csv)　·　[安装剪辑 Skill](https://github.com/HeyMulight/mulight-editor#安装)**
+
+**600 条 WAV · 22 个场景**　[试听 11 号「贴耳掠风」](https://heymulight.com/50-sfx-studio/sfx600/#11) 已换成 B 版。时长 1.6 秒，建议对齐点 0.455 秒，编号和调用路径不变。
 
 做产品片，搜「玻璃 落台」。做财报，搜「数字递增」。点名称能看到声音在第几秒应该碰上画面，点场景卡片可以复制整组落点。下载 ZIP 后完整解压，双击文件夹里的 `index.html` 即可离线试听。
 
@@ -19,7 +21,7 @@
 
 **授权按编号区分**　01–62 沿用[沐光原库说明](sfx600/来源与使用说明.txt)。1001–1538 从 [Wyzowl SFX Kit](https://github.com/wyzowl/sfx-kit) 和 [Lavender 汇编](https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds) 选入 538 条，上游标注为 [CC0 1.0](sfx600/pro/CC0-1.0.txt)。这部分没有对应的生成提示词。101–999 预留给旧项目私有音效。
 
-## 原版 50 SFX 与提示词
+## 基础版 · 50 组提示词
 
 [在线试听和打包下载](https://heymulight.com/50-sfx-studio/)　·　[50 组提示词](prompts.md)　·　[73 个声音落点](cues.csv)　·　[音效授权声明](license.txt)
 
@@ -31,7 +33,7 @@
 
 本仓库维护音效素材和试听网站。原版试听页仍可下载 50 条和对应提示词。剪辑台调用的 [62 条 WAV 和索引](skills/muguang-sound/assets/sounds) 保留旧路径，01–50 编号不变，51–62 包括双击、滚轮、回车、快门、硬币落桌等。[查看扩展库使用说明](skills/muguang-sound/assets/sounds/来源与使用说明.txt)
 
-## 50 SFX 试听示范
+## 基础版试听示范
 
 [![音效示范短片里的黑洞光环](media/cover.jpg)](https://heymulight.com/50-sfx-studio/)
 
@@ -74,7 +76,7 @@ A 版先听水滴落下的那一下。B 版加回了 34 号「深海下潜」里
 
 ## 原版 50 条的来源与授权
 
-50 条音效由 OpenAI Sound 根据文字提示生成，经过筛选和后期处理。适用范围以[音效授权声明](license.txt)为准。在本库拥有的权利范围内，可免费修改并用于个人或商业创作，无需署名，禁止将原始音效重新打包售卖。AI 生成内容可能存在相似性，本库不提供绝对无侵权保证。
+这 50 条音效以 OpenAI Sound 生成的声音为基础，经筛选与后期处理。11 号「贴耳掠风」为 B 版混音，在原版 OpenAI Sound 音效的基础上叠加了两层 CC0 素材，分别为 Ben Burnes 的 Gentle Swish（1004）和 Wyzowl 的 whoosh-medium-soft（1022）。适用范围以[音效授权声明](license.txt)为准。在本库拥有的权利范围内，可免费修改并用于个人或商业创作，无需署名，禁止将原始音效重新打包售卖。AI 生成内容可能存在相似性，本库不提供绝对无侵权保证。
 
 授权仅适用于这 50 条音效的 WAV 和 MP3。演示视频及其中的第三方画面不在音效授权范围内。短片含快速闪光与旋转镜头。查看[镜头出处和剪辑说明](about.txt)。
 
