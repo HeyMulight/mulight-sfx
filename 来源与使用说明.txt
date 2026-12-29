@@ -1,7 +1,11 @@
-沐光专属音效库 · 62 条 WAV
+沐光音效库 · MuLight SFX · 62 条 WAV
 
-01–50 沿用 50 SFX 的原始编号和文件。51–62 使用 OpenAI Sound 生成，经筛选、剪裁、淡化和响度调整。
+01–50 沿用 50 组提示词版的原始编号。51–62 使用 OpenAI Sound 生成，经筛选、剪裁、淡化和响度调整。
 在发布者拥有的权利范围内，允许免费下载、修改及用于个人和商业创作，无需署名。禁止将原始音效重新打包售卖。AI 生成内容可能存在相似性，不提供绝对无侵权保证。
 
 仅适用于本目录音效，不涵盖其他视频、音乐、配音和第三方软件。
-原版 50 条音效说明 https://heymulight.com/50-sfx-studio/#license
+50 条音效说明 https://heymulight.com/50-sfx-studio/#license
+
+11 号「贴耳掠风」为 B 版混音，在原版 OpenAI Sound 音效的基础上叠加了两层 CC0 素材，分别为 Ben Burnes 的 Gentle Swish（1004）和 Wyzowl 的 whoosh-medium-soft（1022）。
+Gentle Swish  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/blob/f2b6264f9ab89fabc266914c3654685d68c5a39b/Micro%20Pack%20-%20Organic%20Wooshes/Gentle%20Swish.wav
+whoosh-medium-soft  https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav
