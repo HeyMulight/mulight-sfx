@@ -1,12 +1,12 @@
 # 沐光音效库 · MuLight SFX
 
-**[打开 600 条试听页](https://heymulight.com/50-sfx-studio/sfx600/)　·　[打包下载全部 WAV](https://github.com/HeyMulight/50-sfx-studio/archive/refs/heads/sfx-600-v2.zip)　·　[查看音效总表](sfx600/音效总表.csv)　·　[安装剪辑 Skill](https://github.com/HeyMulight/mulight-editor#安装)**
+**[打开 600 条试听页](https://heymulight.com/mulight-sfx/sfx600/)　·　[打包下载全部 WAV](https://github.com/HeyMulight/mulight-sfx/archive/refs/heads/sfx-600-v3.zip)　·　[查看音效总表](sfx600/音效总表.csv)　·　[安装剪辑 Skill](https://github.com/HeyMulight/mulight-editor#安装)**
 
-**600 条 WAV · 22 个场景**　[试听 11 号「贴耳掠风」](https://heymulight.com/50-sfx-studio/sfx600/#11) 已换成 B 版。时长 1.6 秒，建议对齐点 0.455 秒，编号和调用路径不变。
+**600 条 WAV · 22 个场景**　[试听 11 号「贴耳掠风」](https://heymulight.com/mulight-sfx/sfx600/#11) 已换成 B 版。时长 1.6 秒，建议对齐点 0.455 秒，编号和调用路径不变。
 
 做产品片，搜「玻璃 落台」。做财报，搜「数字递增」。点名称能看到声音在第几秒应该碰上画面，点场景卡片可以复制整组落点。下载 ZIP 后完整解压，双击文件夹里的 `index.html` 即可离线试听。
 
-[30 秒纯音效示范](https://heymulight.com/50-sfx-studio/sfx600/Showreel.mp3) 用了 37 条音效，44 个落点。每段 5 秒，从产品开箱、软件操作、数据发布到工业装配、雨夜入室和发布会片头。[看六组落点表](sfx600/场景配方.json)
+[30 秒纯音效示范](https://heymulight.com/mulight-sfx/sfx600/Showreel.mp3) 用了 37 条音效，44 个落点。每段 5 秒，从产品开箱、软件操作、数据发布到工业装配、雨夜入室和发布会片头。[看六组落点表](sfx600/场景配方.json)
 
 | 剪辑场景 | 包含分类 | 条数 |
 | --- | --- | ---: |
@@ -23,7 +23,7 @@
 
 ## 基础版 · 50 组提示词
 
-[在线试听和打包下载](https://heymulight.com/50-sfx-studio/)　·　[50 组提示词](prompts.md)　·　[73 个声音落点](cues.csv)　·　[音效授权声明](license.txt)
+[在线试听和打包下载](https://heymulight.com/mulight-sfx/)　·　[50 组提示词](prompts.md)　·　[73 个声音落点](cues.csv)　·　[音效授权声明](license.txt)
 
 ## 找剪映自动剪辑工具？
 
@@ -35,7 +35,7 @@
 
 ## 基础版试听示范
 
-[![音效示范短片里的黑洞光环](media/cover.jpg)](https://heymulight.com/50-sfx-studio/)
+[![音效示范短片里的黑洞光环](media/cover.jpg)](https://heymulight.com/mulight-sfx/)
 
 想听听一层气泡能把画面变成什么样？打开试听页，依次点 **A · 减一层** 和 **B · 完整版**。两段各 7.5 秒，盯住最后那滴水。
 
@@ -43,7 +43,7 @@ A 版先听水滴落下的那一下。B 版加回了 34 号「深海下潜」里
 
 ## 原版怎么用
 
-- **直接剪片**　到[素材库](https://heymulight.com/50-sfx-studio/#sounds)搜编号或动作。试听后下载 WAV，48 kHz、16 位、立体声。MP3 适合快速挑选。
+- **直接剪片**　到[素材库](https://heymulight.com/mulight-sfx/#sounds)搜编号或动作。试听后下载 WAV，48 kHz、16 位、立体声。MP3 适合快速挑选。
 - **想要整套**　点网页右上角「下载全部」。解压后打开「打开试听.html」，可离线使用。请保留文件夹结构。
 - **想知道怎么配**　网站中点「用法」看声音提示词和剪辑建议。正片用到的 37 条音效还可以跳回画面，查看它在哪一帧响起。
 - **让 Codex 配音效**　把剪好的视频、解压后的音效库和音效索引放在同一个项目里。先试下面这段指令。
@@ -64,7 +64,7 @@ A 版先听水滴落下的那一下。B 版加回了 34 号「深海下潜」里
 
 ## 用最近三条视频给自己建库
 
-打开[建库工具](https://heymulight.com/50-sfx-studio/#make)，展开「生成我的建库指令」。给每条视频写一行动作。
+打开[建库工具](https://heymulight.com/mulight-sfx/#make)，展开「生成我的建库指令」。给每条视频写一行动作。
 
 1. 撕膜、开盖、耳机入仓、切价格
 2. 开箱、拧旋钮、亮屏、切参数

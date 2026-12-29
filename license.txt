@@ -5,6 +5,6 @@
 
 适用于本库 50 条音效的 WAV 和 MP3 文件，不包含演示视频及其中的第三方画面。
 
-https://heymulight.com/50-sfx-studio/#license
+https://heymulight.com/mulight-sfx/#license
 Gentle Swish  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/blob/f2b6264f9ab89fabc266914c3654685d68c5a39b/Micro%20Pack%20-%20Organic%20Wooshes/Gentle%20Swish.wav
 whoosh-medium-soft  https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav
